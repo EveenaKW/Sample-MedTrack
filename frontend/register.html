@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account - MedTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="register-body">
+  <button class="back-btn" onclick="goBack()">⬅ Back</button>
+
+  <div class="form-container">
+    <h1>MedTrack</h1>
+    <h3>Create Your Account</h3>
+
+    <form id="registerForm" class="register-form">
+      <table class="register-table">
+        <tr>
+          <td><label for="username">Username</label></td>
+          <td><input type="text" id="username" placeholder="Enter your username" required /></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td><input type="email" id="email" placeholder="Enter your email" required /></td>
+        </tr>
+        <tr>
+          <td><label for="password">Password</label></td>
+          <td><input type="password" id="password" placeholder="Create a password" required /></td>
+        </tr>
+        <tr>
+          <td><label for="confirmPassword">Confirm Password</label></td>
+          <td><input type="password" id="confirmPassword" placeholder="Re-enter password" required /></td>
+        </tr>
+      </table>
+
+      <button type="submit" class="btn primary full">Create Account</button>
+      <p id="successMsg" class="success"></p>
+      <p>Already have an account? <a href="login.html" class="link">Login here</a></p>
+    </form>
+  </div>
+</body>
+</html>

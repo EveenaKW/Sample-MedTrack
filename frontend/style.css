@@ -1,0 +1,477 @@
+/* 🌸 Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #4a1942;
+  background: #ffeef5;
+}
+
+/* 🌷 Generic Buttons */
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn.primary {
+  background: #d63384;
+  color: white;
+}
+.btn.primary:hover {
+  background: #c21873;
+}
+
+.btn.secondary {
+  background: white;
+  border: 2px solid #d63384;
+  color: #d63384;
+}
+.btn.secondary:hover {
+  background: #ffe6f1;
+}
+
+.full {
+  width: 100%;
+}
+
+.success {
+  color: green;
+  margin-top: 10px;
+}
+.error {
+  color: red;
+  margin-top: 10px;
+}
+.link {
+  color: #d63384;
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+/* 🌸 Welcome Page with Blended Background */
+.welcome-body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(255, 230, 240, 0.8), rgba(255, 215, 230, 0.8)),
+    url("https://img.freepik.com/free-vector/medical-background-with-flat-design_23-2147877264.jpg")
+      center/cover no-repeat;
+  background-attachment: fixed;
+}
+
+.welcome-overlay {
+  background: rgba(255, 255, 255, 0.2);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+}
+
+.welcome-container {
+  text-align: center;
+  width: 80%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 50px 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(214, 51, 132, 0.2);
+  animation: fadeIn 1.5s ease;
+}
+
+.logo-large {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #d63384;
+  margin-bottom: 10px;
+  text-shadow: 0 0 8px rgba(255, 192, 203, 0.4);
+}
+
+.quote {
+  font-size: 1.3rem;
+  color: #b3005e;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.description {
+  color: #7a2e4d;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* 🌷 Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* 🌷 Designer Credit */
+.designer-credit {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 1rem;
+  color: #b3005e;
+  letter-spacing: 0.5px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.designer-name {
+  font-weight: 700;
+  color: #d63384;
+  text-shadow: 0 0 8px rgba(214, 51, 132, 0.3);
+  font-style: italic;
+}
+
+.designer-year {
+  color: #c21873;
+  font-weight: 600;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🌸 Login Page with Blended Background */
+.login-body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(255, 230, 240, 0.8), rgba(255, 215, 230, 0.8)),
+    url("https://img.freepik.com/free-vector/abstract-medical-wallpaper-template-design_53876-61808.jpg")
+      center/cover no-repeat;
+  background-attachment: fixed;
+}
+
+.login-overlay {
+  background: rgba(255, 255, 255, 0.3);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(8px);
+}
+
+/* 🌷 Login Box */
+.login-container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 350px;
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #b3005e;
+  margin-bottom: 25px;
+}
+
+.login-form label {
+  display: block;
+  text-align: left;
+  margin-bottom: 8px;
+  color: #b3005e;
+  font-weight: 500;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ffb6c1;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  outline: none;
+  background: #fff8fa;
+}
+
+.login-form input:focus {
+  border-color: #d63384;
+  box-shadow: 0 0 5px rgba(214, 51, 132, 0.3);
+}
+
+/* 🌸 Dashboard */
+.navbar {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-small {
+  color: #d63384;
+  font-size: 2rem;
+}
+
+.hero {
+  height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  background: linear-gradient(135deg, #ffeaf1, #ffd9e8);
+}
+
+.hero-content h2 {
+  font-size: 2.3rem;
+  color: #b3005e;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  color: #7a2e4d;
+  margin-bottom: 30px;
+}
+
+/* 🌸 Add Medicine Page */
+.addmed-body {
+  height: 100vh;
+  background: linear-gradient(rgba(255, 234, 241, 0.8), rgba(255, 217, 232, 0.8)),
+    url('https://img.freepik.com/free-vector/healthcare-medical-concept-background_1017-26830.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.addmed-container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 380px;
+  backdrop-filter: blur(10px);
+}
+
+.addmed-form label {
+  display: block;
+  text-align: left;
+  margin-bottom: 6px;
+  color: #b3005e;
+  font-weight: 500;
+}
+
+.addmed-form input,
+.addmed-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ffb6c1;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  outline: none;
+  background: #fff8fa;
+}
+
+.addmed-form input:focus,
+.addmed-form select:focus {
+  border-color: #d63384;
+  box-shadow: 0 0 6px rgba(214, 51, 132, 0.3);
+}
+
+/* 🌸 Back Button */
+.back-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #d63384;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.back-btn:hover {
+  background: #c21873;
+  transform: scale(1.05);
+}
+
+/* 🌸 View Medicines Page */
+.viewmed-full {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(rgba(255, 220, 235, 0.7), rgba(255, 230, 240, 0.7)),
+    url("https://img.freepik.com/free-vector/medical-background-with-flat-design_23-2147877264.jpg")
+      center/cover no-repeat;
+  background-attachment: fixed;
+}
+
+.viewmed-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.viewmed-container {
+  width: 95%;
+  max-width: 1100px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(214, 51, 132, 0.2);
+  padding: 40px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  overflow-y: auto;
+}
+
+/* 🌸 Medicine Table */
+.medicine-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  font-size: 1rem;
+  box-shadow: 0 4px 15px rgba(214, 51, 132, 0.1);
+}
+
+.medicine-table th {
+  background-color: #d63384;
+  color: #fff;
+  padding: 12px;
+}
+
+.medicine-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ffd6e0;
+  color: #7a2e4d;
+  background-color: #fff8fa;
+  text-align: center;
+}
+
+.medicine-table tr:hover td {
+  background-color: #ffeaf1;
+}
+
+.delete-btn {
+  background: #d63384;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #c21873;
+}
+
+/* 🌸 Profile Section */
+.profile-section {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.profile-icon {
+  background: #d63384;
+  color: white;
+  font-size: 1.4rem;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.profile-icon:hover {
+  transform: scale(1.1);
+  background: #c21873;
+}
+
+.profile-card {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  background: rgba(255, 240, 246, 0.95);
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  padding: 15px 20px;
+  width: 230px;
+  text-align: left;
+  font-size: 0.95rem;
+  color: #7a2e4d;
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+}
+
+.profile-card h3 {
+  color: #d63384;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.profile-card p {
+  margin: 6px 0;
+}
+
+.hidden {
+  display: none;
+}
+
+.logout-btn.small {
+  background: #d63384;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn.small:hover {
+  background: #c21873;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile - MedTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="pink-bg">
+  <button class="back-btn" onclick="goBack()">⬅ Back</button>
+
+  <div class="profile-page-container">
+    <div class="profile-card-large">
+      <div class="avatar-circle">👩‍⚕️</div>
+      <h2 id="fullProfileUser">User Name</h2>
+      <p><strong>Joined on:</strong> <span id="fullProfileJoin"></span></p>
+      <p><strong>Total Medicines:</strong> <span id="fullProfileMeds"></span></p>
+
+      <div class="profile-desc">
+        <p>Welcome to your personal MedTrack profile 💖</p>
+        <p>Here you can keep track of your medicines, schedules, and upcoming reminders easily.</p>
+      </div>
+
+      <div class="buttons">
+        <a href="dashboard.html" class="btn primary">Go to Dashboard</a>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
